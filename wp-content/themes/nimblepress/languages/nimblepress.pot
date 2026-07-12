@@ -1,0 +1,577 @@
+# Copyright (C) 2024 Codebard
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: nimblepress 1.0.0\n"
+"Report-Msgid-Bugs-To: https:codebard.com\n"
+"Last-Translator: FULL NAME <contact@codebard.com>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-01-28T21:03:15+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.4.0\n"
+"X-Domain: nimblepress\n"
+
+#. Theme Name of the theme
+msgid "NimblePress"
+msgstr ""
+
+#. Theme URI of the theme
+msgid "https://codebard.com/nimblepress"
+msgstr ""
+
+#. Description of the theme
+msgid "Fast, lightweight, optimized and easy to use."
+msgstr ""
+
+#. Author of the theme
+msgid "Codebard"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://codebard.com"
+msgstr ""
+
+#: 404.php:18
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: 404.php:22
+msgid "It looks like nothing was found at this location. Maybe try one of the links below or a search?"
+msgstr ""
+
+#: 404.php:31
+msgid "Most Used Categories"
+msgstr ""
+
+#. translators: %1$s: smiley
+#: 404.php:49
+msgid "Try looking in the monthly archives. %1$s"
+msgstr ""
+
+#. translators: 1: title.
+#: comments.php:35
+msgid "One thought on &ldquo;%1$s&rdquo;"
+msgstr ""
+
+#. translators: 1: comment count number, 2: title.
+#: comments.php:41
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:68
+msgid "Comments are closed."
+msgstr ""
+
+#: footer.php:18
+msgid "https://wordpress.org/"
+msgstr ""
+
+#. translators: %s: CMS name, i.e. WordPress.
+#: footer.php:21
+msgid "Proudly powered by %s"
+msgstr ""
+
+#. translators: 1: Theme name, 2: Theme author.
+#: footer.php:27
+msgid "Theme: %1$s by %2$s."
+msgstr ""
+
+#: functions.php:53
+msgid "Primary"
+msgstr ""
+
+#: functions.php:130
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:132
+msgid "Add widgets here."
+msgstr ""
+
+#: header.php:26
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:49
+msgid "Menu"
+msgstr ""
+
+#. translators: %s: post date.
+#: inc/template-tags.php:30
+msgctxt "post date"
+msgid "Posted on %s"
+msgstr ""
+
+#. translators: %s: post author.
+#: inc/template-tags.php:46
+msgctxt "post author"
+msgid "by %s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:63
+msgid ", "
+msgstr ""
+
+#. translators: 1: list of categories.
+#: inc/template-tags.php:66
+msgid "Posted in %1$s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:70
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#. translators: 1: list of tags.
+#: inc/template-tags.php:73
+msgid "Tags %1$s"
+msgstr ""
+
+#. translators: %s: post title
+#: inc/template-tags.php:83
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: inc/template-tags.php:100
+#: template-parts/content-page.php:39
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: inc/woocommerce.php:186
+msgid "View your shopping cart"
+msgstr ""
+
+#. translators: number of items in the mini cart.
+#: inc/woocommerce.php:190
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: search query.
+#: search.php:22
+msgid "Search Results for: %s"
+msgstr ""
+
+#: single.php:23
+msgid "Previous:"
+msgstr ""
+
+#: single.php:24
+msgid "Next:"
+msgstr ""
+
+#: template-parts/content-none.php:14
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:24
+msgid "Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:37
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:44
+msgid "It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help."
+msgstr ""
+
+#: template-parts/content-page.php:25
+#: template-parts/content.php:53
+msgid "Pages:"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content.php:40
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#. Header Background Color
+msgid "Header Background Color"
+msgstr ""
+
+#. Footer Background Color
+msgid "Footer Background Color"
+msgstr ""
+
+#. Header Shadow
+msgid "Header Shadow"
+msgstr ""
+
+#. Footer Shadow
+msgid "Header Shadow"
+msgstr ""
+
+#. Widget Shadow
+msgid "Widget Shadow"
+msgstr ""
+
+#. Widget Background Color
+msgid "Widget Background Color"
+msgstr ""
+
+#. Layout
+msgid "Layout"
+msgstr ""
+
+#. Site Width
+msgid "Site Width"
+msgstr ""
+
+#. Header Height (default: auto)
+msgid "Header Height (default: auto)"
+msgstr ""
+
+#. Footer Height (default: auto)
+msgid "Footer Height (default: auto)"
+msgstr ""
+
+#. Site Contained/Full Width 
+msgid "Site Contained/Full Width"
+msgstr ""
+
+#. Full Width 
+msgid "Full Width"
+msgstr ""
+
+#. Contained 
+msgid "Contained"
+msgstr ""
+
+#. Site Background Color 
+msgid "Site Background Color"
+msgstr ""
+
+#. Body Background Color 
+msgid "Body Background Color"
+msgstr ""
+
+#. Site Border Size
+msgid "Site Border Size"
+msgstr ""
+
+#. Site Border Color
+msgid "Site Border Color"
+msgstr ""
+
+#. Site Shadow Color
+msgid "Site Shadow Color"
+msgstr ""
+
+#. Fonts
+msgid "Fonts"
+msgstr "
+
+#. Body Font
+msgid "Body Font"
+msgstr ""
+
+#. Heading Font
+msgid "Heading Font"
+msgstr ""
+
+#. Nav Menu Font
+msgid "Nav Menu Font"
+msgstr ""
+
+#. The site-wide background color
+msgid "The site-wide background color"
+msgstr ""
+
+#. Background color for the main content area
+msgid "Background color for the main content area"
+msgstr ""
+
+#. Border size for entire site - not used if the site is not set to "contained" width.
+msgid "Border size for entire site - not used if the site is not set to "contained" width."
+msgstr ""
+
+#. Border color for the site border above - not used if the site is not set to "contained" width.
+msgid "Border color for the site border above - not used if the site is not set to "contained" width."
+msgstr ""
+
+#. Site shadow & color - not used if the site is not set to "contained" width.
+msgid "Site shadow & color - not used if the site is not set to "contained" width."
+msgstr ""
+
+#. The background for the header
+msgid "The background for the header"
+msgstr ""
+
+#. Shadow for the header. Set to your site or body color to make disappear.
+msgid "Shadow for the header. Set to your site or body color to make disappear."
+msgstr ""
+
+#. Background color of the footer
+msgid "Background color of the footer"
+msgstr ""
+
+#. Shadow for the footer. Set to your site or body color to make disappear.
+msgid "Shadow for the footer. Set to your site or body color to make disappear."
+msgstr ""
+
+#. Background color for the individual widgets.
+msgid "Background color for the individual widgets."
+msgstr ""
+
+#. Shadow for the widgets. Set to your site or body color to make disappear.
+msgid "Shadow for the widgets. Set to your site or body color to make disappear."
+msgstr ""
+
+#. Width of the site
+msgid "Width of the site"
+msgstr ""
+
+#. Minimum height of the header
+msgid "Minimum height of the header"
+msgstr ""
+
+#. Minimum height of the footer
+msgid "Minimum height of the footer"
+msgstr ""
+
+#. Full width allows header and footer to extend, contained keeps them contained into site width.
+msgid "Full width allows header and footer to extend, contained keeps them contained into site width."
+msgstr ""
+
+#. Font for body and general text
+msgid "Font for body and general text"
+msgstr ""
+
+#. Font for headings across the site
+msgid "Font for headings across the site"
+msgstr ""
+
+#. Font for the navigation menus
+msgid "Font for the navigation menus"
+msgstr ""
+
+#. Font for the links across the site
+msgid "Font for the links across the site"
+msgstr ""
+
+#. SEO
+msgid "SEO"
+msgstr ""
+
+#. Inline the css
+msgid "Inline the css"
+msgstr "Inline the css"
+
+#. Loads the already small theme CSS inline and makes the site faster by avoiding render-blocking and one extra call
+msgid "Loads the already small theme CSS inline and makes the site faster by avoiding render-blocking and one extra call"
+msgstr ""
+
+#. Yes
+msgid "Yes"
+msgstr ""
+
+#. No
+msgid "No"
+msgstr ""
+
+#. Hide NimblePress link in footer
+msgid "Hide NimblePress link in footer"
+msgstr ""
+
+#. Hides the link to NimblePress in footer. If you keep the link to help the theme, we\'d appreciate it!
+msgid "Hides the link to NimblePress in footer. If you keep the link to help the theme, we\'d appreciate it!"
+msgstr ""
+
+#. Built with
+msgid "Built with"
+msgstr ""
+
+#. Layout
+msgid "Layout"
+msgstr ""
+
+#. Title
+msgid "Title"
+msgstr ""
+
+#. Show
+msgid "Show"
+msgstr ""
+
+#. (only for pages)
+msgid " (only for pages)"
+msgstr ""
+
+#. Header
+msgid "Header"
+msgstr ""
+
+#. Hide
+msgid "Hide"
+msgstr ""
+
+#. Comments
+msgid "Comments"
+msgstr ""
+
+#. Post Navigation
+msgid "Post Navigation"
+msgstr ""
+
+#. Post Metadata
+msgid "Post Metadata"
+msgstr ""
+
+#. Button Background Color
+msgid "Button Background Color"
+msgstr ""
+
+#. The background color for buttons.
+msgid "The background color for buttons."
+msgstr ""
+
+#. Button Hover Background Color
+msgid "Button Hover Background Color"
+msgstr ""
+
+#. The background color for buttons when hovered.
+msgid "The background color for buttons when hovered."
+msgstr ""
+
+#. Button Text Color
+msgid "Button Text Color"
+msgstr ""
+
+#. Button Text Color
+msgid "The color for the text on the buttons."
+msgstr ""
+
+#. Menu Link Color
+msgid "Menu Link Color"
+msgstr ""
+
+#. Colors of link in the header menu.
+msgid "Colors of link in the header menu."
+msgstr ""
+
+#. Heading Color
+msgid "Heading Color."
+msgstr ""
+
+#. Color for the headings across the site.
+msgid "Color for the headings across the site."
+msgstr ""
+
+#. Site Title Size
+msgid "Site Title Size"
+msgstr ""
+
+#. The size for site title in case you are using a text title instead of image logo.
+msgid "The size for site title in case you are using a text title instead of image logo."
+msgstr ""
+
+
+#. Site Title Color
+msgid "Site Title Color"
+msgstr ""
+
+#. Color for the site title
+msgid "Color for the site title"
+msgstr ""
+
+#. Site Description Color
+msgid "Site Description Color"
+msgstr ""
+
+#. Site Description Color
+msgid "Color for the site description"
+msgstr ""
+
+#. Site Description Font Size
+msgid "Site Description Font Size"
+msgstr ""
+
+#. The size for site description font in case you are using a the site description.
+msgid "The size for site description font in case you are using a the site description."
+msgstr ""
+
+#. Link Color
+msgid "Link Color"
+msgstr ""
+
+#. Color for links across the site
+msgid "Color for links across the site"
+msgstr ""
+
+#. Link Hover Color
+msgid "Link Hover Color"
+msgstr ""
+
+#. Hover color for links across the site
+msgid "Hover color for links across the site"
+msgstr ""
+
+#. Inline navigation JavaScript
+msgid "Inline navigation JavaScript"
+msgstr ""
+
+#. Loads the already small theme navigation JavaScript inline and makes the site faster by avoiding one extra call and script load time
+msgid "Loads the already small theme navigation JavaScript inline and makes the site faster by avoiding one extra call and script load time"
+msgstr ""
+
+#. Strong magenta
+msgid "Strong magenta"
+msgstr ""
+
+#. Light grayish magenta
+msgid "Light grayish magenta"
+msgstr ""
+
+#. Very light gray
+msgid "Very light gray"
+msgstr ""
+
+#. Very dark gray
+msgid "Very dark gray"
+msgstr ""
+
+#. Vivid cyan blue to vivid purple
+msgid "Vivid cyan blue to vivid purple"
+msgstr ""
+
+#. Vivid green cyan to vivid cyan blue
+msgid "Vivid green cyan to vivid cyan blue"
+msgstr ""
+
+#. Light green cyan to vivid green cyan
+msgid "Light green cyan to vivid green cyan"
+msgstr ""
+
+#. Luminous vivid amber to luminous vivid orange
+msgid "Luminous vivid amber to luminous vivid orange"
+msgstr ""
+
+#. Luminous vivid orange to vivid red
+msgid "Luminous vivid orange to vivid red"
+msgstr ""
+
+
+#. Go premium for more features
+msgid "Go premium for more features"
+msgstr ""
+
+
+#. Link Text Decoration
+msgid "Link Text Decoration"
+msgstr ""
+
+#. Decoration for the links across the site
+msgid "Decoration for the links across the site"
+msgstr ""

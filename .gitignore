@@ -1,0 +1,20 @@
+# --- WordPress core (managed by LocalWP, not versioned) ---
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/license.txt
+/readme.html
+/xmlrpc.php
+
+# --- Secrets & local-dev files (never commit) ---
+wp-config.php
+local-xdebuginfo.php
+*.log
+
+# --- wp-content: track themes and exports, ignore the rest ---
+/wp-content/*
+!/wp-content/themes/
+!/wp-content/exports/
+
+# uploads, plugins, cache, upgrade dirs stay out (binary/managed)
