@@ -12,6 +12,10 @@ wp-config.php
 local-xdebuginfo.php
 *.log
 
+# --- Hidden dot files/folders stay on the local PC only ---
+.*
+!.gitignore
+
 # --- wp-content: track themes and exports, ignore the rest ---
 /wp-content/*
 !/wp-content/themes/
