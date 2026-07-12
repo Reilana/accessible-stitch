@@ -1,0 +1,59 @@
+# The Accessible Stitch — Changelog
+
+A running record of what was done to this site and why. Newest entries at the top.
+Kept for the allie.me case study and as a session-to-session memory that survives
+any one tool. Maintained with Claude Code at the end of each work session.
+
+## 2026-07-12 — Version control and project policies
+
+- Initialized a local Git repository at the site root (branch: main).
+  Tracks wp-content themes, README.md, and this changelog. WordPress core,
+  wp-config.php (secrets), uploads, plugins, and logs are excluded.
+- Policy set: hidden dot files and folders never leave this PC. Blanket `.*`
+  exclusion in .gitignore (only .gitignore itself is tracked, since the rules
+  have to travel with the repo). Untracked .htaccess accordingly.
+- Policy set: nothing gets pushed or uploaded off this machine without an
+  explicit go-ahead. The repo is local-only for now; no GitHub remote yet.
+- Read the 16-week plan (Downloads/16-week-full-stack-plan.docx) and mapped
+  Phase 1 status against it. Remaining for Phase 1: manual NVDA + JAWS pass,
+  case-study write-up, media with alt text, child-theme decision (note:
+  Twenty Twenty-Four is a block theme, so "child theme" needs a conscious
+  choice), content export into the repo.
+
+## 2026-07-11 — Accessibility audit and fix
+
+- Audited Home, About, and Guides against WCAG 2.2 AA (code-level checks:
+  contrast math on every visible text element, heading structure, landmarks,
+  alt text, focus visibility via real keyboard testing, link quality).
+- Results: contrast passes AA everywhere (~15:1 body text); one H1 per page
+  with no skipped levels; header/nav/main/footer landmarks plus a working
+  "Skip to content" link; visible 2px focus outline; underlined descriptive
+  links; mobile menu button labeled "Open menu"; zoom not disabled.
+- Found and fixed: the header navigation landmark had no accessible name
+  while the three footer navs were labeled (About, Privacy, Social Media).
+  Added "ariaLabel":"Main" to the core/navigation block in the header
+  template part (via the site editor's code editor mode). All four nav
+  landmarks now announce with names. Renamed the navigation menu to "Main"
+  along the way (note: WordPress does NOT use the menu title as aria-label;
+  the block attribute is the mechanism).
+- Known scanner false positive: when logged in, hidden srcless admin-bar
+  images get flagged for missing alt. Scan logged out to avoid the noise.
+
+## 2026-07-11 — Content, front page, navigation, cleanup
+
+- Created and published three pages: Home (welcome and mission), About
+  (personal story: accessibility engineering path, daily AT user, why this
+  site), and Guides (short intro; first real guides to come; "About page"
+  is a descriptive link).
+- Set Settings → Reading to a static front page: Home. Deleted an empty
+  user-created "Front Page" template that was overriding the homepage with
+  a blank page.
+- Navigation: the header menu was an auto Page List block showing every
+  page. Converted it to an editable menu, removed "Sample Page" and the old
+  "The Accessible Stitch" demo page from it, and reordered to
+  Home · About · Guides.
+- Trashed two leftover pages: "Sample Page" (WordPress demo) and "The
+  Accessible Stitch" (old demo front page; recoverable from Trash ~30 days).
+- Current pages: Home (front), About, Guides, Privacy Policy (draft).
+  Active theme: Twenty Twenty-Four (block theme). Content, menus, and
+  template edits live in the database, not theme files.
