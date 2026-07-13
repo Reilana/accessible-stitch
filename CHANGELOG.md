@@ -4,6 +4,21 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-12 — Full voice rewrite
+
+- Rewrote every page (Home, About, Guides hub, all three guides) in Allison's
+  own voice, using her 16-week plan document as the style reference: plain
+  declarative sentences, first person, concrete specifics, no exclamation
+  points, no pep-talk closings, no "whether you're X or Y" constructions,
+  no em-dash chains. Zero exclamation marks remain site-wide.
+- Home page rewritten from marketing-speak ("dedicated community and resource
+  hub designed to bridge the gap") to plain statements of what the site is
+  and who it's for, with links to Guides and About.
+- Guide section headings simplified (Yarn, Hooks, Small tools, Magnifiers,
+  Lighting, Contrast, Where to shop).
+- Photo alt text simplified to purely descriptive phrasing, updated both in
+  the page markup and the media library so they stay in sync.
+
 ## 2026-07-12 — Two more guides; Guides page becomes a real hub
 
 - Published "Beginner Crochet Resources: Learning by Ear and by Hand"
