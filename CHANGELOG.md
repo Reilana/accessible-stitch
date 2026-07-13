@@ -4,6 +4,19 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-12 — First real guide published
+
+- Published "Shopping for Crochet Supplies with Low or No Vision" as a child
+  page of Guides (URL: /guides/shopping-for-crochet-supplies-with-low-or-no-vision/).
+  Covers yarn selection (weight, texture, color), tactile hook identification,
+  small tools (locking stitch markers, talking tape measures, clicker counters),
+  hands-free magnifiers (with the low-power/big-lens advice), daylight task
+  lighting and positioning, contrast tricks (lap cloth first), and where to shop.
+- Structure kept screen-reader friendly: one H1, seven H2 sections, semantic
+  lists, ~800 words, no images yet (add later with alt text).
+- Updated the Guides page intro to announce and link the new guide with
+  descriptive link text.
+
 ## 2026-07-12 — Version control and project policies
 
 - Initialized a local Git repository at the site root (branch: main).
