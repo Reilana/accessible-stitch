@@ -4,6 +4,20 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-12 — Photos added to the shopping guide
+
+- Added three openly-licensed photos (CC0/public domain, sourced from Wikimedia
+  Commons, no attribution required) to the crochet supplies guide, each with
+  descriptive alt text written after actually viewing the image:
+  - Hands crocheting a colorful granny-square blanket (intro)
+  - Bright orange yarn ball on pale striped fabric (Yarn section — it
+    demonstrates the exact contrast advice the section gives)
+  - Hand holding a magnifying glass in use (Magnifiers section)
+- Uploaded via the REST API with alt_text set at upload time, inserted as
+  image blocks at the relevant sections. Verified alt attributes on the live
+  page. Note: media files live in wp-content/uploads, which is intentionally
+  not in Git; the media library and database carry them.
+
 ## 2026-07-12 — First real guide published
 
 - Published "Shopping for Crochet Supplies with Low or No Vision" as a child
