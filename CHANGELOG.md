@@ -4,6 +4,16 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-12 — Second voice pass, based on my real writing
+
+- Found a better voice reference: my own answers in Documents/Manual Audit
+  Take Home Interview Questions.docx (written without AI by requirement).
+- Rewrote all six pages again to match how I actually write: plain statements
+  followed by concrete examples, connectors like However and Also, reasoning
+  explained step by step, conversational rather than polished. Removed the
+  essay-style fragments and aphorisms the first rewrite had introduced.
+- All pages verified live afterward, images and alt text intact.
+
 ## 2026-07-12 — Full voice rewrite
 
 - Rewrote every page (Home, About, Guides hub, all three guides) in Allison's
