@@ -7,9 +7,9 @@ any one tool. Maintained with Claude Code at the end of each work session.
 ## 2026-07-12 — About page trimmed
 
 - Removed the career-goal mentions from the About page (accessibility
-  engineer path, freeCodeCamp, CPACC). The page now sticks to who I am as
-  a crafter and what the site is for. The invitation to report anything
-  that does not work with a screen reader stays.
+  engineer path, freeCodeCamp, CPACC), and then also the line inviting bug
+  reports about screen reader problems. The page now sticks to who I am as
+  a crafter and what the site is for.
 
 ## 2026-07-12 — Second voice pass, based on my real writing
 
