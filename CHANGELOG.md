@@ -4,6 +4,13 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-12 — About page trimmed
+
+- Removed the career-goal mentions from the About page (accessibility
+  engineer path, freeCodeCamp, CPACC). The page now sticks to who I am as
+  a crafter and what the site is for. The invitation to report anything
+  that does not work with a screen reader stays.
+
 ## 2026-07-12 — Second voice pass, based on my real writing
 
 - Found a better voice reference: my own answers in Documents/Manual Audit
