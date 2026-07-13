@@ -4,6 +4,18 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-12 — Footer navigation removed
+
+- Replaced the theme's demo footer (three nav columns full of dead
+  placeholder links: Team, History, Careers, Terms and Conditions, Contact
+  Us, Facebook, Instagram, Twitter/X) with a minimal footer: site logo,
+  site title, tagline, and the Designed with WordPress credit.
+- Side effect worth remembering: the footer no longer links to the Privacy
+  Policy page (still an unpublished draft anyway). If that page ever gets
+  published, it needs a link from somewhere.
+- Landmark count per page drops from four navs to one, which will read
+  cleaner in the screen reader pass.
+
 ## 2026-07-12 — About page trimmed
 
 - Removed the career-goal mentions from the About page (accessibility
