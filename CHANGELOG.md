@@ -4,6 +4,25 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-12 — Two more guides; Guides page becomes a real hub
+
+- Published "Beginner Crochet Resources: Learning by Ear and by Hand"
+  (/guides/beginner-crochet-resources-learning-by-ear-and-by-hand/): how to
+  vet video tutorials by their narration, audio/podcast options, NLS BARD,
+  written patterns vs charts, Ravelry, NFB Krafters Division, hand-under-hand
+  learning. NOTE: specific resource mentions (NLS/BARD, Ravelry, NFB Krafters
+  Division) should be verified and expanded with personal favorites before
+  the site goes public.
+- Published "How to Make a Slip Knot by Feel"
+  (/guides/how-to-make-a-slip-knot-by-feel/): a 7-step fully tactile method
+  with an ordered list, feel-based troubleshooting (wrong-strand test), and
+  alternative learning routes. First true how-to on the site.
+- Reworked the Guides page into a hub: intro, "Available guides" H2 with a
+  linked list of all three guides (descriptive link text plus a one-line
+  summary each), and a closing paragraph keeping the About link.
+- Both guides created as child pages of Guides via the REST API with clean
+  block markup (much more reliable than driving the editor UI).
+
 ## 2026-07-12 — Photos added to the shopping guide
 
 - Added three openly-licensed photos (CC0/public domain, sourced from Wikimedia
