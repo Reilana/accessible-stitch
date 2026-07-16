@@ -4,6 +4,24 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 — Manual NVDA pass finds what the tools missed
+
+- First finding from the manual screen reader pass: pressing H on the
+  homepage announced "Home, heading level 1." Structurally valid, and every
+  automated tool passed it, but "Home" tells a screen reader user nothing
+  about where they landed. All automated tools passed the heading; my ears
+  failed it. That sentence is the case study.
+- Checked the related surfaces before fixing: the document title was already
+  fine (WordPress uses site name plus tagline for the static front page, so
+  the tab and NVDA page-load announcement were never affected), and the nav
+  menu stores its own labels, so renaming the page could not break it.
+- Fix: renamed the Home page title to "Crochet and Needlework for Blind and
+  Low Vision Crafters." The H1 now introduces the site; the nav still says
+  Home; the slug and document title are unchanged. Verified live.
+- Still to listen for on the rest of the pass: About (H1 "About" is a strong
+  convention, probably fine) and the Guides hub (H1 "Guides" is borderline;
+  could become "Crochet Guides" or similar if it sounds thin by ear).
+
 ## 2026-07-13 — pa11y: clean sweep
 
 - Ran pa11y 9.0.1 (WCAG 2 AA) against all six pages: Home, About, Guides
