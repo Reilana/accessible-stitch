@@ -4,6 +4,31 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 — Lighthouse, and the forced-colors discovery
+
+- The PageSpeed Insights link could not have worked: pagespeed.web.dev runs
+  from Google servers, which cannot reach a .local site. Local-only sites
+  need local Lighthouse (DevTools, or the CLI).
+- Ran Lighthouse CLI locally (mobile): Performance 83, Accessibility 95,
+  Best Practices 79, SEO 92. The one accessibility failure (color contrast,
+  reported as #111111 text on #000000 background) contradicted Lighthouse's
+  own screenshot, which led to the real discovery of the day:
+- The site as served is Twenty Twenty-Four's LIGHT scheme: #111111 text on
+  #f9f9f9 background, contrast about 17.6:1. It has looked dark in every
+  screenshot this whole project because Windows High Contrast (forced
+  colors) repaints it at the OS level, black background and yellow links.
+  Forced colors even leaked into the headless Lighthouse run and confused
+  the contrast checker, which measured the author text color against the
+  forced background. Re-running with ForcedColors disabled:
+  Accessibility 100, contrast passes.
+- Case study gold: three environments gave three different answers for the
+  same page. My browser (forced colors active), headless with OS leak-through
+  (false contrast failure), and a neutral run (clean pass). Automated tools
+  measure an environment, not just a site.
+- Legitimately actionable from the report: no meta description (SEO). The
+  HTTPS warnings and the performance numbers are local-hosting artifacts
+  that only matter once the site has a real host.
+
 ## 2026-07-13 — First WAVE scan, and a lesson about test environments
 
 - Ran WAVE on the homepage. It reported 13 errors, 49 alerts, and an AIM
