@@ -4,6 +4,20 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 — pa11y: clean sweep
+
+- Ran pa11y 9.0.1 (WCAG 2 AA) against all six pages: Home, About, Guides
+  hub, and the three guides. Zero issues on every page with the default
+  HTML_CodeSniffer runner, and zero issues again with the axe runner.
+  Twelve scans, twelve clean results.
+- Scans used a Chrome launch config that disables forced colors, applying
+  the lesson from the Lighthouse run, so these results reflect what
+  visitors actually receive.
+- Automated tooling status across the board: pa11y clean (both runners),
+  Lighthouse accessibility 100 in a neutral environment, WAVE clean once
+  extension noise is excluded, plus the earlier hand-rolled audit. What
+  remains is the part tools cannot do: the manual NVDA and JAWS pass.
+
 ## 2026-07-13 — Lighthouse, and the forced-colors discovery
 
 - The PageSpeed Insights link could not have worked: pagespeed.web.dev runs
