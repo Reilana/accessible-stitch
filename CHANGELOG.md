@@ -4,6 +4,23 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 - JAWS links list works, plus a keyboard finding
+
+- The earlier links-list failure was my keyboard, not the site or JAWS.
+  Worked it out by elimination: quick keys (D, H, T) worked but chorded
+  commands did nothing, and Insert+T answered as plain T ("no tables"),
+  which proved the nav-cluster Insert key never reaches JAWS on this
+  keyboard. With Num Lock off, numpad 0 works as the JAWS key: numpad 0
+  plus T spoke the window title, and numpad 0 plus F7 opened the links
+  list. Resolution: use numpad 0 as the JAWS key on this machine. The
+  Fn row is also unreliable here (Fn+F7 launches the Snipping Tool), so
+  Command Search (Insert+Space, then J) is the fallback for anything
+  bound to a function key.
+- Links list on the homepage: dialog opened with all links present,
+  including Skip to content, and each one was reachable one by one with
+  the arrow keys. Link names make sense read out of context. No unlabeled
+  or mystery links. Homepage links-list check passes.
+
 ## 2026-07-13 - JAWS manual pass: homepage
 
 - Walked the homepage with JAWS using D (next different element). Heard, in
