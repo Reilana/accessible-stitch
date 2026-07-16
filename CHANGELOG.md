@@ -4,6 +4,23 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 — First WAVE scan, and a lesson about test environments
+
+- Ran WAVE on the homepage. It reported 13 errors, 49 alerts, and an AIM
+  score of 5.8, which looked alarming. Investigation showed every error
+  (8 missing alts, 5 missing form labels, 44 broken same-page links, dozens
+  of tabindex entries) came from a single hidden container: a Microsoft
+  Translator widget that a browser extension injects into every page I
+  visit. It is not in the HTML the server sends. Visitors never get it.
+- Verified the served HTML directly: zero missing alts, zero unlabeled
+  fields, zero broken same-page links, no layout tables. WAVE also found
+  0 contrast errors and confirmed the structure (one H1, single labeled
+  nav, header/main/footer, working skip link, language set).
+- Lesson for the case study: automated tools scan the rendered DOM, so
+  browser extensions contaminate results. Re-run scans in a private window
+  or with extensions disabled. One item to check on the clean re-run: a
+  single Redundant Link alert (adjacent links to the same URL).
+
 ## 2026-07-12 — Footer navigation removed
 
 - Replaced the theme's demo footer (three nav columns full of dead
