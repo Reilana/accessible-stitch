@@ -4,6 +4,21 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 - JAWS manual pass: homepage
+
+- Walked the homepage with JAWS using D (next different element). Heard, in
+  order: the H1, the three paragraphs, the two in-content links (guides,
+  About page), then the footer ending at the WordPress credit link. That
+  matches the served content exactly.
+- Just as important, what did not come up: no unlabeled elements, no stray
+  graphics, no leftover demo links, and none of the hidden translator
+  widget content, confirming display:none content stays out of the JAWS
+  buffer.
+- Still open on this page: a links list check (Insert+F7 did not open the
+  list on this machine; need to retry with the laptop layout key or
+  Insert+F3) and a regions pass (expecting banner, nav "Main", main,
+  contentinfo).
+
 ## 2026-07-13 — Manual NVDA pass finds what the tools missed
 
 - First finding from the manual screen reader pass: pressing H on the
