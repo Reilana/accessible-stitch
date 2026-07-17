@@ -1,8 +1,8 @@
 # The Accessible Stitch — Changelog
 
 A running record of what was done to this site and why. Newest entries at the top.
-Kept for the allie.me case study and as a session-to-session memory that survives
-any one tool. Maintained with Claude Code at the end of each work session.
+Kept for the allie.me case study and as a working memory that survives any one
+tool. Updated at the end of each work session.
 
 ## 2026-07-13 - Slip knot guide passes; manual audit complete
 
