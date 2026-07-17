@@ -4,6 +4,24 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 - Slip knot guide passes; manual audit complete
+
+- The slip knot guide passed, including the listen that mattered most:
+  the seven-step tactile method reads as a proper ordered list, so a
+  crafter mid-project always knows which step they are on.
+- That completes the manual screen reader audit: all six pages passed in
+  JAWS and NVDA, tested by a daily screen reader user. One content fix
+  came out of the pass (the homepage H1) and two tester-environment
+  findings were diagnosed and documented along the way (the keyboard's
+  broken Insert key, and a transient empty-buffer state).
+- Full audit record for the case study: manual code-level audit, WAVE,
+  Lighthouse, pa11y (both runners), and a two-screen-reader manual pass,
+  with every false alarm root-caused and every real finding fixed and
+  committed. Phase 1 testing is done. What remains for Phase 1 is the
+  write-up for allie.me, verifying the named resources in the beginner
+  guide, the child theme decision (a meta description could ride along
+  with it), and a content export into the repo.
+
 ## 2026-07-13 - Shopping guide and beginner resources guide pass
 
 - The shopping guide passed the manual screen reader pass. That page was
