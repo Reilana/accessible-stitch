@@ -189,7 +189,7 @@ tool. Updated at the end of each work session.
 ## 2026-07-12 — Second voice pass, based on my real writing
 
 - Found a better voice reference: my own answers in Documents/Manual Audit
-  Take Home Interview Questions.docx (written without AI by requirement).
+  Take Home Interview Questions.docx, written entirely in my own words.
 - Rewrote all six pages again to match how I actually write: plain statements
   followed by concrete examples, connectors like However and Also, reasoning
   explained step by step, conversational rather than polished. Removed the
