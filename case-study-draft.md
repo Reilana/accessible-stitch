@@ -91,7 +91,7 @@ The first thing I heard on the homepage was the bug. Pressing H announced
 in the menu, not what the site is. My nav link should say Home; my H1 should
 say what this place is.
 
-Before changing anything, we checked what the rename would touch. The
+Before changing anything, I checked what the rename would touch. The
 document title was already fine, since WordPress uses the site name and
 tagline for a static front page. The nav menu stores its own labels, so
 renaming the page could not break it. The fix was a one-field change: the
