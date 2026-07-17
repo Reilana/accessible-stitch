@@ -4,6 +4,23 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a working memory that survives any one
 tool. Updated at the end of each work session.
 
+## 2026-07-13 - Child theme created and activated; meta descriptions added
+
+- Created a child theme of Twenty Twenty-Four named The Accessible Stitch
+  (wp-content/themes/the-accessible-stitch) and activated it. This closes
+  the child-theme item from the Phase 1 plan with a block-theme-appropriate
+  approach: the child carries the site's customized header and footer as
+  template part files (parts/header.html with the "Main" nav label and the
+  pinned menu, parts/footer.html with the minimal footer), which means
+  those customizations now live in version control instead of only in the
+  database.
+- functions.php adds a meta description to the head: a hand-written one for
+  the front page, and one generated from the excerpt for other pages.
+- Verified after the switch: H1s, nav links and the "Main" label, minimal
+  footer, page titles, and content all intact on every page checked.
+  Lighthouse after the change: SEO 100 (meta-description audit passes) and
+  accessibility still 100.
+
 ## 2026-07-13 - Slip knot guide passes; manual audit complete
 
 - The slip knot guide passed, including the listen that mattered most:
