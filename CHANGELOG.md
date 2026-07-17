@@ -4,6 +4,21 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 - About page passes in both JAWS and NVDA
+
+- JAWS on About: numpad 0 + T spoke the correct page title ("About - The
+  Accessible Stitch"), H found the single heading (the H1), and R walked
+  the region landmarks. The "About" H1 was left as is: unlike "Home," it
+  is a strong convention and held up by ear.
+- Switched to NVDA and ran the same pass: About passed there too. Two
+  screen readers agreeing is the result that counts.
+- Earlier in the session the links list briefly reported "no links" on
+  every page including the known-good homepage. It resolved after
+  re-establishing focus in the page. Because the failure was identical
+  across all pages including one that had just passed, it was diagnosed
+  as tester-environment state (virtual cursor or focus), not a site
+  defect. Same reasoning pattern as the WAVE and Lighthouse false alarms.
+
 ## 2026-07-13 - JAWS links list works, plus a keyboard finding
 
 - The earlier links-list failure was my keyboard, not the site or JAWS.
