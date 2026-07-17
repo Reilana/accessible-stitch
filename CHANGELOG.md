@@ -4,6 +4,17 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 - Guides hub passes in both JAWS and NVDA
+
+- The Guides hub passed the manual pass in both screen readers. The
+  "Guides" H1, flagged earlier as borderline, held up by ear and stays.
+  The "Available guides" H2 and the linked list of three guides with
+  descriptive link text are doing their job.
+- Manual pass scoreboard: Home, About, and the Guides hub complete. Next
+  is the shopping guide (seven H2 sections, six lists, three images with
+  alt text), then the beginner resources guide, then the slip knot guide
+  (listening for whether the ordered list announces step numbers).
+
 ## 2026-07-13 - About page passes in both JAWS and NVDA
 
 - JAWS on About: numpad 0 + T spoke the correct page title ("About - The
