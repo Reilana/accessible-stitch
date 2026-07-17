@@ -4,6 +4,19 @@ A running record of what was done to this site and why. Newest entries at the to
 Kept for the allie.me case study and as a session-to-session memory that survives
 any one tool. Maintained with Claude Code at the end of each work session.
 
+## 2026-07-13 - Shopping guide and beginner resources guide pass
+
+- The shopping guide passed the manual screen reader pass. That page was
+  the fullest test on the site: seven H2 sections forming a clean audible
+  outline under the H1, six lists announcing their item counts, and all
+  three images reading their alt text in the content flow. No findings
+  reported.
+- The beginner resources guide passed as well.
+- Scoreboard: five of six pages complete (Home, About, Guides hub,
+  shopping guide, beginner resources). Only the slip knot guide remains,
+  with one specific listen: whether the seven-step ordered list announces
+  step numbers so a crafter always knows where they are in the sequence.
+
 ## 2026-07-13 - Guides hub passes in both JAWS and NVDA
 
 - The Guides hub passed the manual pass in both screen readers. The
