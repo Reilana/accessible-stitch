@@ -10,31 +10,23 @@ the throughline: I test everything I build with the screen readers I use every d
 
 ## Site structure
 
-- **Home** — static front page with the site's mission
-- **About** — who I am and why I built this
-- **Guides** — upcoming step-by-step tutorials for low/no-vision crafting
-- Navigation: Home · About · Guides (all four nav landmarks carry accessible names)
+- **Home:** static front page with the site's mission
+- **About:** who I am and why I built this
+- **Guides:** step-by-step guides for blind and low-vision crafters
 
-## Accessibility work so far
+## Accessibility testing
 
-Audited against WCAG 2.2 AA (July 2026):
+Audited against WCAG 2.2 AA in July 2026:
 
-- **Contrast (1.4.3):** all text passes AA on the dark theme — body text ~15:1
-- **Headings (1.3.1):** one H1 per page, no skipped levels
-- **Landmarks & skip link (2.4.1):** header/nav/main/footer, "Skip to content" works
-- **Keyboard focus (2.4.7):** visible 2px high-contrast outline via `:focus-visible`
-- **Links (1.4.1):** underlined and descriptive — no "click here"
-- **Fixed:** the header navigation landmark had no accessible name while the three
-  footer navs did. Added `"ariaLabel":"Main"` to the `core/navigation` block so
-  screen reader users get "Main navigation" instead of an anonymous region.
+- Manual testing with JAWS and NVDA passed on all six pages
+- pa11y reported zero issues, and Lighthouse scored accessibility 100
+- Fixed one defect found by ear: the header navigation landmark had no accessible name
 
-Next: manual NVDA + JAWS testing pass, and a full case study write-up.
+Read the [case study (PDF)](case-study/Accessible_Stitch_Case_Study.pdf) or the [changelog](CHANGELOG.md).
 
 ## Tech notes
 
-- WordPress (block theme: Twenty Twenty-Four) running on [LocalWP](https://localwp.com/)
-- Page content, menus, and template-part edits for block themes live in the
-  **database**, not theme files — this repo versions the theme code; content
-  exports can be added under `wp-content/exports/`
-- WordPress core, `wp-config.php` (secrets), uploads, and plugins are intentionally
-  untracked (see `.gitignore`)
+- WordPress with a child theme of Twenty Twenty-Four, in `wp-content/themes/the-accessible-stitch`, running on [LocalWP](https://localwp.com/)
+- The `nimblepress` theme folder is a third-party theme by Codebard, not my work
+- Page content and menus live in the database, not in this repo
+- WordPress core, `wp-config.php`, uploads and plugins are not tracked
